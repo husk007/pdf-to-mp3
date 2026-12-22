@@ -269,3 +269,12 @@ Ten skrypt w języku Python konwertuje pliki PDF na pliki audio MP3 z obsługą 
 Ten projekt jest licencjonowany na warunkach licencji MIT.
 
 ---
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="brand/husk/husk-lockup-light.svg">
+  <img src="brand/husk/husk-lockup-dark.svg" alt="huSk" width="120">
+</picture>
+
+Zmiany w tym forku: **huSk** · projekt oryginalny: [lazycatcoder/pdf-to-mp3](https://github.com/lazycatcoder/pdf-to-mp3)
